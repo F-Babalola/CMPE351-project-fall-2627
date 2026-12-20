@@ -5,7 +5,7 @@ Inputs must be taken from text file with command arguments. And results also sho
 written to output file and screen.
 
 ### Before anything
-You need to copy the template file according to your programming language preference. For C, the cmpe351.c.orig file should be copied as cmpe351.c,and for C++, the cmpe351.cpp.orig file should be copied as cmpe351.cpp.
+You need to copy the template file the cmpe351.c.orig file as cmpe351.c.
 
 ### To compile project
 `make all`
